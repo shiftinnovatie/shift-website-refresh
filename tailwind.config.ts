@@ -52,6 +52,10 @@ export default {
           DEFAULT: "hsl(var(--linkedin))",
           foreground: "hsl(var(--linkedin-foreground))",
         },
+        footer: {
+          DEFAULT: "hsl(var(--footer))",
+          foreground: "hsl(var(--footer-foreground))",
+        },
       },
       backgroundImage: {
         'gradient-primary': 'var(--gradient-primary)',

@@ -1,8 +1,9 @@
 # Roadmap
 
 ## In uitvoering
+- [ ] Alle zichtbare teksten controleren op spelling, grammatica en consistentie
+- [ ] Desktop-, tablet- en mobiele weergave controleren
+- [ ] Navigatie, uitklappers, carrousel, profielen en contactlinks controleren
+- [ ] Duidelijke fouten corrigeren en de volledige controle opnieuw uitvoeren
 
 ## Afgerond
-- [x] Profielen Guust en Lars: nieuwe masterteksten en studierichting
-- [x] Profiel Lotte: e-mail en telefoonnummer toevoegen
-- [x] FAQ: vraagtekst leesbaar houden bij aanwijzen

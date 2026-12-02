@@ -19,12 +19,12 @@ export const competencies: CompetencyItem[] = [
   },
   {
     icon: Target,
-    title: "Flexibel Maatwerk",
+    title: "Flexibel maatwerk",
     description: "Geen standaardoplossingen, elk project is afgestemd op de specifieke context en doelstelling.",
   },
   {
     icon: Users,
-    title: "Frisse & Kritische blik",
+    title: "Frisse & kritische blik",
     description: "We combineren jonge denkkracht met analytisch vermogen en durven bestaande aannames uit te dagen.",
   },
   {

@@ -35,7 +35,7 @@ export const Contact = () => {
             <div className="w-14 h-14 bg-gradient-primary rounded-full flex items-center justify-center mx-auto mb-4">
               <Mail className="w-6 h-6 text-primary-foreground" />
             </div>
-            <h3 className="text-xl font-bold mb-2">Email</h3>
+            <h3 className="text-xl font-bold mb-2">E-mail</h3>
             <span className="text-muted-foreground hover:text-primary transition-colors">
               info@shift-innovatie.nl
             </span>

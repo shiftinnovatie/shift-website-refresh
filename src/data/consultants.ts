@@ -53,9 +53,9 @@ export const consultants: ConsultantInfo[] = [
     image: guustBartelsImage,
     study: "Master Energy Science",
     description:
-      "Guust is master student Energy Science aan de Universiteit Utrecht. Hij is erg geïnteresseerd in energiesystemen en duurzaamheid. Tijdens de studie leert hij veel over de analyse en integratie van verschillende energiesystemen. Daarnaast wil hij bijdragen aan de integratie van technische innovaties.",
+      "Guust is masterstudent Energy Science aan de Universiteit Utrecht. Hij is erg geïnteresseerd in energiesystemen en duurzaamheid. Tijdens de studie leert hij veel over de analyse en integratie van verschillende energiesystemen. Daarnaast wil hij bijdragen aan de integratie van technische innovaties.",
     email: "g.bartels@shift-innovatie.nl",
-    phone: "06-23274997",
+    phone: "+31 6 23274997",
     linkedin: "https://www.linkedin.com/in/guust-bartels/",
   },
   {
@@ -63,7 +63,7 @@ export const consultants: ConsultantInfo[] = [
     image: philipSmidsImage,
     study: "Master Complex Systems Engineering and Management",
     description:
-      "Philip is master student Complex Systems Engineering and Management aan de TU Delft, waarbinnen hij zich heeft gespecialiseerd in de transport en logistiek. Tijdens zijn bachelor heeft hij zich verder verdiept in het sociaal ondernemerschap, waarbij hij erg geïnteresseerd is in maatschappelijk verantwoord ondernemen en het opstellen van duurzame bedrijfsmodellen. Verder hoopt hij bij te dragen aan het vinden van creatieve oplossingen en uitdagende vraagstukken.",
+      "Philip is masterstudent Complex Systems Engineering and Management aan de TU Delft, waarbinnen hij zich heeft gespecialiseerd in de transport en logistiek. Tijdens zijn bachelor heeft hij zich verder verdiept in het sociaal ondernemerschap, waarbij hij erg geïnteresseerd is in maatschappelijk verantwoord ondernemen en het opstellen van duurzame bedrijfsmodellen. Verder hoopt hij bij te dragen aan het vinden van creatieve oplossingen en uitdagende vraagstukken.",
     email: "p.smids@shift-innovatie.nl",
     phone: "+31 6 11451827",
     linkedin: "https://www.linkedin.com/in/philip-smids/",
@@ -95,7 +95,7 @@ export const consultants: ConsultantInfo[] = [
     imageScale: 1.35,
     study: "Natuurwetenschap & Innovatiemanagement",
     description:
-      "Lotte is een bachelor student Natuurwetenschap & Innovatiemanagement. Hierbinnen volgt zij de track life sciences en daarnaast volgt zij de minor Brains and Bodies. Zij is geïnteresseerd in het innoveren binnen de gezondheidszorg en verduurzaming op dit vlak. Ook verheugt zij zich erop haar expertise uit te breiden door actief bij te dragen aan het vinden van oplossingen voor innovatieve problemen.",
+      "Lotte is bachelorstudent Natuurwetenschap & Innovatiemanagement. Hierbinnen volgt zij de track life sciences en daarnaast volgt zij de minor Brains and Bodies. Zij is geïnteresseerd in het innoveren binnen de gezondheidszorg en verduurzaming op dit vlak. Ook verheugt zij zich erop haar expertise uit te breiden door actief bij te dragen aan het vinden van oplossingen voor innovatieve problemen.",
     email: "l.visser@shift-innovatie.nl",
     phone: "+31 6 44714983",
     linkedin: "https://www.linkedin.com/in/lotte-visser-240b21330/",
@@ -129,34 +129,34 @@ export const advisors: ConsultantInfo[] = [
     image:
       "https://cdn.sanity.io/images/mwby6hwm/production/4d1a4d679713285da8010653648da1fbca2fc48c-800x800.jpg?w=512&h=512",
     description:
-      "Thomas is een PhD kandidaat bij de Universiteit Utrecht. In het recente verleden was hij onderdeel van Shift Innovatie en heeft veel ondersteund bij zorg technische vraagstukken. Hij doet onderzoek naar de regulatie, vergoeding en het innovatiesysteem van op stamcellen gebaseerde gentherapieën voor zeldzame ziektes als onderdeel van het CURE4LIFE consortium. Zijn ervaringen in de zorgsector en universiteit helpt Shift Innovatie in deze sectoren goed advies in te winnen van Thomas.",
+      "Thomas is een PhD-kandidaat bij de Universiteit Utrecht. In het recente verleden was hij onderdeel van Shift Innovatie en heeft hij veel ondersteund bij zorgtechnische vraagstukken. Hij doet onderzoek naar de regulatie, vergoeding en het innovatiesysteem van op stamcellen gebaseerde gentherapieën voor zeldzame ziektes als onderdeel van het CURE4LIFE-consortium. Zijn ervaringen in de zorgsector en de universiteit helpen Shift Innovatie in deze sectoren goed advies in te winnen bij Thomas.",
   },
   {
     name: "Oskar Meijerink",
     image:
       "https://cdn.sanity.io/images/mwby6hwm/production/387b61befb8613494e035df1be9bb3ee169bc7da-800x800.jpg?w=512&h=512",
     description:
-      "Oskar is een Energy Science-alumnus, afgestudeerd op het gebied van bio-brandstoffen voor de luchtvaart. Tijdens zijn studie aan de Universiteit Utrecht, Imperial College Londen en Royal Melbourne Institute of Technology heeft hij zich gespecialiseerd in de ontwikkeling en stimulering van duurzame energie. Daarnaast was hij gedurende die periode ook consultant bij Shift Innovatie. Op dit moment is hij werkzaam bij SkyNRG als Head of Future Fuels, hier werkt hij aan de marktontwikkeling van bio-brandstoffen met een specialisatie op supply chain development. Naast zijn werk, is Oskar een fervent sporter en is hij vrijwilliger bij grote sportevenementen.",
+      "Oskar is een Energy Science-alumnus, afgestudeerd op het gebied van biobrandstoffen voor de luchtvaart. Tijdens zijn studie aan de Universiteit Utrecht, Imperial College Londen en Royal Melbourne Institute of Technology heeft hij zich gespecialiseerd in de ontwikkeling en stimulering van duurzame energie. Daarnaast was hij gedurende die periode ook consultant bij Shift Innovatie. Op dit moment is hij werkzaam bij SkyNRG als Head of Future Fuels. Hier werkt hij aan de marktontwikkeling van biobrandstoffen met een specialisatie op supply chain development. Naast zijn werk is Oskar een fervent sporter en is hij vrijwilliger bij grote sportevenementen.",
   },
   {
     name: "Thijs van Hasselt",
     image:
       "https://cdn.sanity.io/images/mwby6hwm/production/2c4b624cecdd36a5a1a42c5f7848b73df2ba5ab6-800x800.jpg?w=512&h=512",
     description:
-      "Thijs heeft een achtergrond in innovatie- en marketingmanagement en is met name geïnteresseerd in nieuwe technologieën en het vermarkten hiervan. Hij heeft meerdere ondernemingen en een stichting op zijn naam staan en is tevens mede-oprichter van Shift Innovatie. Tegenwoordig werkt hij als Head of Marketing bij LessonUp. Met zijn ondernemersgeest en kennis van marketing ondersteunt Thijs het team van Shift Innovatie waar nodig.",
+      "Thijs heeft een achtergrond in innovatie- en marketingmanagement en is met name geïnteresseerd in nieuwe technologieën en het vermarkten hiervan. Hij heeft meerdere ondernemingen en een stichting op zijn naam staan en is tevens medeoprichter van Shift Innovatie. Tegenwoordig werkt hij als Head of Marketing bij LessonUp. Met zijn ondernemersgeest en kennis van marketing ondersteunt Thijs het team van Shift Innovatie waar nodig.",
   },
   {
     name: "Jan-Willem Potse",
     image:
       "https://cdn.sanity.io/images/mwby6hwm/production/8e12eb2a26bf40071cca1ad4abeb570e62fda7d1-775x775.jpg?w=512&h=512",
     description:
-      "Jan-Willem is als adviseur Duurzame Leefomgeving en Mobiliteit bij AT Osborne actief bezig met complexe problemen in de leefomgeving en in het samenbrengen van betrokken partijen. Hierin is hij actief bij SmartWayz.NL en de Nationale Krachtenbundeling Automatisch Openbaar Vervoer. Zijn ervaring in mobiliteit en in combinatie met duurzaamheid is een belangrijke factor voor Shift Innovatie om hem als adviseur te hebben!",
+      "Jan-Willem is als adviseur Duurzame Leefomgeving en Mobiliteit bij AT Osborne actief bezig met complexe problemen in de leefomgeving en met het samenbrengen van betrokken partijen. Hierin is hij actief bij SmartWayz.NL en de Nationale Krachtenbundeling Automatisch Openbaar Vervoer. Zijn ervaring met mobiliteit en duurzaamheid maakt hem voor Shift Innovatie een belangrijke adviseur!",
   },
   {
     name: "Stijn Maatman",
     image:
       "https://cdn.sanity.io/images/mwby6hwm/production/9927ac5832090817ccb56bb15ff2f4f63c62d9e6-800x800.jpg?w=512&h=512",
     description:
-      "Als energie-ontwikkelaar bij Nuna energy is Stijn bezig met het implementeren van data- en softwareoplossingen voor een toekomstbestendige leefwereld. Door zijn ervaringen in de energie sector bij ook o.a. Energiepartners en Arcadis | Over Morgen, kan hij ons adviseren op het gebied van energie transitie en duurzaamheid.",
+      "Als energie-ontwikkelaar bij Nuna Energy is Stijn bezig met het implementeren van data- en softwareoplossingen voor een toekomstbestendige leefwereld. Door zijn ervaringen in de energiesector bij onder andere Energiepartners en Arcadis | Over Morgen kan hij ons adviseren over de energietransitie en duurzaamheid.",
   },
 ];

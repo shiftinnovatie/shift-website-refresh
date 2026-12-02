@@ -77,6 +77,7 @@ export const Services = () => {
                 <Button
                   variant="ghost"
                   onClick={() => setStrategischOpen((open) => !open)}
+                  aria-expanded={strategischOpen}
                   className="w-full justify-between mt-4"
                 >
                   {strategischOpen ? "Verberg expertises" : "Bekijk onze expertises"}
@@ -126,6 +127,7 @@ export const Services = () => {
                 <Button
                   variant="ghost"
                   onClick={() => setEnergieOpen((open) => !open)}
+                  aria-expanded={energieOpen}
                   className="w-full justify-between mt-4"
                 >
                   {energieOpen ? "Verberg expertises" : "Bekijk onze expertises"}
@@ -195,7 +197,7 @@ export const Services = () => {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="text-center text-muted-foreground max-w-2xl mx-auto mb-16"
         >
-          Benieuwd of we iets voor uw organisatie kunnen betekenen? Neem gerust contact op, we gaan graag het gesprek aan.
+          Benieuwd of we iets voor uw organisatie kunnen betekenen? Neem gerust contact op, dan gaan we graag het gesprek aan.
         </motion.p>
 
         <motion.div
@@ -234,6 +236,9 @@ export const Services = () => {
             className="w-full"
           >
           <div className="flex flex-col md:flex-row md:items-center gap-4">
+            <div className="hidden md:flex shrink-0">
+              <CarouselPrevious className="static translate-y-0" aria-label="Vorige klant" />
+            </div>
             <div className="w-full min-w-0 flex-1">
               <CarouselContent className="-ml-4">
                 {clientProjects.map((project) => (
@@ -261,7 +266,10 @@ export const Services = () => {
                 ))}
               </CarouselContent>
             </div>
-            <div className="flex justify-center gap-3 md:flex-col md:justify-center">
+            <div className="hidden md:flex shrink-0">
+              <CarouselNext className="static translate-y-0" aria-label="Volgende klant" />
+            </div>
+            <div className="flex justify-center gap-3 md:hidden">
               <CarouselPrevious className="static translate-y-0" aria-label="Vorige klant" />
               <CarouselNext className="static translate-y-0" aria-label="Volgende klant" />
             </div>
