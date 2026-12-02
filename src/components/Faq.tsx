@@ -95,7 +95,7 @@ export const Faq = () => {
                   variant="ghost"
                   onClick={() => toggleItem(index)}
                   aria-expanded={isOpen}
-                  className="w-full h-auto justify-between p-6 text-left hover:bg-transparent"
+                  className="w-full h-auto justify-between p-6 text-left hover:bg-transparent hover:text-foreground"
                 >
                   <span className="text-lg font-semibold">{faq.question}</span>
                   {isOpen ? (

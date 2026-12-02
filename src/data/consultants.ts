@@ -51,9 +51,9 @@ export const consultants: ConsultantInfo[] = [
   {
     name: "Guust Bartels",
     image: guustBartelsImage,
-    study: "Natuurwetenschap & Innovatiemanagement",
+    study: "Master Energy Science",
     description:
-      "Guust is een bachelor student Natuurwetenschap en Innovatiemanagement. Hij is breed geïnteresseerd in de energie en transport sector. Hiernaast heeft hij zich tijdens zijn studie extra verdiept in de wiskunde en informatica. Guust is geïnteresseerd in het implementeren van technische innovaties. Naast zijn studie is Guust een jaar lang fulltime actief geweest als penningmeester van een studievereniging. Hier heeft hij veel geleerd over het beheren van het vermogen van een vereniging.",
+      "Guust is master student Energy Science aan de Universiteit Utrecht. Hij is erg geïnteresseerd in energiesystemen en duurzaamheid. Tijdens de studie leert hij veel over de analyse en integratie van verschillende energiesystemen. Daarnaast wil hij bijdragen aan de integratie van technische innovaties.",
     email: "g.bartels@shift-innovatie.nl",
     phone: "06-23274997",
     linkedin: "https://www.linkedin.com/in/guust-bartels/",
@@ -81,9 +81,9 @@ export const consultants: ConsultantInfo[] = [
   {
     name: "Lars Donath",
     image: larsDonathImage,
-    study: "Natuurwetenschap & Innovatiemanagement",
+    study: "Master Energy Science",
     description:
-      "Lars is bachelor student Natuurwetenschap & Innovatiemanagement en hij volgt de track energie en transport. Hij is geïnteresseerd in alles wat te maken heeft met innovatie, technologie en duurzaamheid. Verder hoopt hij hier nog meer over te leren en zo bij te kunnen dragen aan het maken van impact.",
+      "Lars is masterstudent Energy Science aan de Universiteit Utrecht en combineert een bèta-achtergrond met kennis van innovatiemanagement, de energietransitie en duurzaamheid. Hij heeft een brede interesse in technologische innovatie en duurzame vraagstukken. Vanuit een analytische en oplossingsgerichte blik streeft hij ernaar zijn kennis verder te verdiepen en in te zetten om klanten te helpen bij complexe uitdagingen, met als doel het creëren van resultaat waar echt wat mee gedaan wordt.",
     email: "l.donath@shift-innovatie.nl",
     phone: "+31 6 30068167",
     linkedin: "https://www.linkedin.com/in/lars-donath-6209292b8/",
@@ -96,6 +96,8 @@ export const consultants: ConsultantInfo[] = [
     study: "Natuurwetenschap & Innovatiemanagement",
     description:
       "Lotte is een bachelor student Natuurwetenschap & Innovatiemanagement. Hierbinnen volgt zij de track life sciences en daarnaast volgt zij de minor Brains and Bodies. Zij is geïnteresseerd in het innoveren binnen de gezondheidszorg en verduurzaming op dit vlak. Ook verheugt zij zich erop haar expertise uit te breiden door actief bij te dragen aan het vinden van oplossingen voor innovatieve problemen.",
+    email: "l.visser@shift-innovatie.nl",
+    phone: "+31 6 44714983",
     linkedin: "https://www.linkedin.com/in/lotte-visser-240b21330/",
   },
   {
