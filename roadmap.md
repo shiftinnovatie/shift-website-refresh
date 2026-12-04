@@ -1,9 +1,9 @@
 # Roadmap
 
 ## In uitvoering
-- [ ] Alle zichtbare teksten controleren op spelling, grammatica en consistentie
-- [ ] Desktop-, tablet- en mobiele weergave controleren
-- [ ] Navigatie, uitklappers, carrousel, profielen en contactlinks controleren
-- [ ] Duidelijke fouten corrigeren en de volledige controle opnieuw uitvoeren
 
 ## Afgerond
+- [x] Alle zichtbare teksten gecontroleerd op spelling, grammatica en consistentie
+- [x] Desktop-, tablet- en mobiele weergave gecontroleerd
+- [x] Navigatie, uitklappers, carrousel, profielen en contactlinks gecontroleerd
+- [x] Duidelijke fouten gecorrigeerd en de volledige controle opnieuw uitgevoerd

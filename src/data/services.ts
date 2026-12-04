@@ -30,7 +30,7 @@ export const strategischServices: ServiceItem[] = [
 ];
 
 /**
- * Energie en Life-sciences expertises.
+ * Energie en Life Sciences expertises.
  * Pas hier titels en beschrijvingen aan.
  */
 export const energieServices: ServiceItem[] = [
